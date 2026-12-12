@@ -1,19 +1,24 @@
 # BYOA
 
-The main working scene will be under **Assets/Scenes/StadiumPeople**
+This project uses Unity 6.2 (6000.2.8f1)
 
+**Navigation**
+</br>
+The main working scene will be under **Assets/Scenes/StadiumPeople**.
 The current scene looks empty as the scene will be spouted out to reso with alpha on, and players will be spawned into the scene eventually.
-
+</br>
 </br>
 <img width="435" height="253" alt="Screenshot 2026-12-12 104755" src="https://github.com/user-attachments/assets/04d4674c-9868-4835-8c78-80ddf4fb1b7a" />
-
+</br>
+</br>
 To test if it is working, you can drag the "wall avatars" folder under "Assets" and drag it into your own Desktop folder and click run. If it works fine, there should be players running around in a blank screen.
-
+</br>
 </br>
 <img width="500" height="257" alt="Screenshot 2026-12-12 104838" src="https://github.com/user-attachments/assets/51a13485-04a0-4d43-b68f-d58aab323a26" />
-
-**Game objects in the scene**
-
+</br>
+</br>
+**Game Objects in the scene**
+</br>
 </br>
 <img width="383" height="305" alt="Screenshot 2026-12-12 100634" src="https://github.com/user-attachments/assets/7a5162cc-4787-4ae5-909d-2cfed69466d8" />
 </br>
